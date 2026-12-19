@@ -1,0 +1,13 @@
+# Build & OS artifacts
+target/
+**/*.rs.bk
+*.exe
+*.dll
+*.pdb
+*.lib
+*.zip
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

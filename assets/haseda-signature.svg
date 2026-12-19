@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="124" viewBox="0 0 840 124" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="840" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090C12"/>
+      <stop offset="50%" stop-color="#101622"/>
+      <stop offset="100%" stop-color="#0B0F17"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6D88C" stop-opacity="0.15"/>
+      <stop offset="35%" stop-color="#E5B96F" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#E5B96F" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="emblem" x1="24" y1="22" x2="96" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7DF9C"/>
+      <stop offset="100%" stop-color="#C88D32"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="837" height="121" rx="18" fill="url(#bg)" stroke="url(#gold)" stroke-width="1.5"/>
+
+  <!-- Subtle architectural grid lines -->
+  <line x1="128" y1="18" x2="128" y2="106" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+  <circle cx="770" cy="62" r="34" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="770" cy="62" r="22" stroke="#E5B96F" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 4"/>
+  <circle cx="770" cy="62" r="5" fill="#E5B96F"/>
+
+  <!-- Monogram Seal: Stylized G + H -->
+  <rect x="26" y="24" width="76" height="76" rx="16" fill="#131926" stroke="url(#emblem)" stroke-width="1.5"/>
+  <path d="M51 44V80M77 44V80M51 62H77" stroke="url(#emblem)" stroke-width="4.2" stroke-linecap="round"/>
+  <circle cx="64" cy="62" r="26" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <!-- Typography -->
+  <text x="154" y="46" fill="#E5B96F" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="3.5">ARCHITECTED &amp; CRAFTED BY</text>
+  <text x="154" y="80" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="800" letter-spacing="0.8">Haseda</text>
+  <text x="278" y="79" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" font-weight="600">@haseda0</text>
+  <text x="154" y="101" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" letter-spacing="0.4">GEANZ Ecosystem  ·  Rust Core (JNI &amp; PyO3)  ·  Android Shizuku  ·  Desktop Neural Bridge</text>
+</svg>
